@@ -1,0 +1,9 @@
+image_path,gender,region,age_group,skin_tone
+sample_images/person1.jpg,male,Europe,adult,light
+sample_images/person2.jpg,female,Europe,adult,medium
+sample_images/person3.jpg,male,Asia,senior,dark
+sample_images/person4.jpg,female,Asia,senior,light
+sample_images/person5.jpg,male,Europe,adult,medium
+sample_images/person6.jpg,female,Europe,adult,dark
+sample_images/person7.jpg,male,Asia,senior,light
+sample_images/person8.jpg,female,Asia,senior,medium
